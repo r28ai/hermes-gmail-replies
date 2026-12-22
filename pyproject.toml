@@ -1,0 +1,13 @@
+[project]
+name = "hermes-gmail-replies"
+version = "0.1.0"
+description = "Hermes plugin: read Gmail and answer it, with each reply going to the right person."
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["charter-ai>=0.6.0,<0.8", "httpx>=0.27,<1"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint.per-file-ignores]
+"__init__.py" = ["N999"]
