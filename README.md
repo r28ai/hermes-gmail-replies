@@ -36,8 +36,7 @@ Try: *"Has support answered about order 1234? If not, chase them."*
 
 ## Set up
 
-The plugin needs a Hermes version with the plugin SDK (`hermes_sdk`). It is on Hermes's `main` branch and
-comes after v1.0.8.
+The plugin needs Hermes 1.1.0 or newer.
 
 You sign in with a Google OAuth client of your own.
 
