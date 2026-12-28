@@ -1,5 +1,5 @@
 name: gmail-replies
-version: 0.1.0
+version: 0.1.1
 description: "Read Gmail and answer it, with each reply going to the right person: Reply-To is honoured, answering your own sent message reaches the other person, and you approve the resolved recipients before anything is sent."
 author: Nathan Queme
 kind: standalone

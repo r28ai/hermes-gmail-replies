@@ -47,7 +47,7 @@ You sign in with a Google OAuth client of your own.
 4. Install the plugin, give it the client's ID and secret when asked, then sign in:
 
    ```bash
-   hermes plugins install r28ai/hermes-gmail-replies --enable
+   hermes plugins install nathanqueme/hermes-gmail-replies --enable
    hermes auth add gmail-replies:google
    ```
 
@@ -87,7 +87,7 @@ To disconnect, run `hermes auth logout gmail-replies:google`.
 
 ## Development
 
-Gmail's requests and responses are handled by [Charter](https://github.com/r28ai/charter), an
+Gmail's requests and responses are handled by [Charter](https://github.com/nathanqueme/charter), an
 open-source library for agent tools. `recipients.py` holds the reply rules and uses no network.
 
 With Hermes Agent and `charter-ai` installed in the same environment:
